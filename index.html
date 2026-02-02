@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Weather App</h1>
+
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="Enter city name..." autocomplete="off">
+            <button id="search-btn">Search</button>
+        </div>
+
+        <div id="error-message" class="error hidden"></div>
+
+        <div id="weather-info" class="weather-info hidden">
+            <div class="city-name">
+                <h2 id="city"></h2>
+                <p id="country"></p>
+            </div>
+
+            <div class="weather-icon">
+                <img id="icon" src="" alt="Weather icon">
+                <p id="description"></p>
+            </div>
+
+            <div class="temperature">
+                <h1 id="temp"></h1>
+            </div>
+
+            <div class="details">
+                <div class="detail-item">
+                    <span class="label">Feels Like</span>
+                    <span id="feels-like" class="value"></span>
+                </div>
+                <div class="detail-item">
+                    <span class="label">Humidity</span>
+                    <span id="humidity" class="value"></span>
+                </div>
+                <div class="detail-item">
+                    <span class="label">Wind Speed</span>
+                    <span id="wind" class="value"></span>
+                </div>
+            </div>
+        </div>
+
+        <p class="api-note">
+            Note: Get your free API key from
+            <a href="https://openweathermap.org/api" target="_blank">OpenWeatherMap</a>
+        </p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
